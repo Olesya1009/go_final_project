@@ -83,3 +83,5 @@ docker run --rm -p 7540:7540 -v "${PWD}/data:/data" todo-planner
 После запуска приложение доступно по адресу:
 
 http://localhost:7540/
+
+Проект подготовлен к ревью.
